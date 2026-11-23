@@ -1,4 +1,4 @@
 {
-  "version": "2.1.7",
-  "releaseNotes": "Fixed container photo capture and added the required in-app location/camera disclosure."
+  "version": "2.1.8",
+  "releaseNotes": "Fixed container photo capture, refreshed the app look with dark mode and a new icon, added Scan EIR to container pickup, and improved update checks."
 }
